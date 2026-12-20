@@ -25,7 +25,7 @@ Replace these prompts with your own answers in English.
 Student: Akhmetov Mansur
 Group: SE2517
 Course: Advanced Programming 1
-Repository: [GitHub link]
+Repository: https://github.com/mansurahmetov33-gif/A1_Starter
 
 ## Project Description
 
